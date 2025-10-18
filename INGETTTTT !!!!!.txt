@@ -1,0 +1,50 @@
+INGETTTTT !!!!!
+
+Struktur Dasar HTML
+
+Teks (paragraf <p>, heading <h1>–<h6>).
+
+Gambar (<img>), video, audio.
+
+Tabel (<table>), daftar (<ul>, <ol>).
+
+Form input (<form>) dan link (<a>).
+
+
+
+Tag Umum
+<p> → paragraf teks
+
+<h1>–<h6> → judul dan subjudul
+
+<a> → tautan/link
+
+<img> → menampilkan gambar
+
+<ul> / <ol> → daftar (bullet/nomor)
+
+<table> → tabel data
+
+
+Semantic HTML
+<header> → bagian atas halaman
+
+<nav> → menu navigasi
+
+<section> → seksi/konten terkait
+
+<article> → konten mandiri
+
+<footer> → bagian bawah halaman
+
+
+Form HTML
+<form> → wadah form
+
+<input> → input data singkat
+
+<textarea> → input teks panjang
+
+<button> → tombol submit/reset
+
+<select> → dropdown list
